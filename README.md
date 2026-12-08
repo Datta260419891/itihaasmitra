@@ -1,0 +1,12 @@
+# ItihaasMitra - Aaj Ka Itihaas, On This Day in History (India-first)
+
+ItihaasMitra - On this day in history: events, births and deaths, India-first filter, search any day. Free, official Wikipedia data. By Crackexam Team.
+
+Live site: https://itihaasmitra.surge.sh
+
+This is a static website (plain HTML, CSS and JavaScript, no build step). The files in this repository are the files served by the live site. Open `index.html` through any static web server to run it.
+
+Third-party libraries bundled in the site keep their own licences (see the library files or their upstream projects). This repository has no project licence yet; the owner has not chosen one.
+
+---
+Prepared and designed by Crackexam.co.in Team (https://crackexam.co.in)
